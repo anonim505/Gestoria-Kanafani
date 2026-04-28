@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Gestoría Alkanafani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>FOZI ALKANAFANI ALCHAARANI</h1>
+            <p>Gestoría Administrativa y Servicios Legales</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Nuestros Servicios</a></li>
+                <li><a href="contacto.html" class="active">Contacto y Opiniones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contacto-container">
+        <section class="datos-contacto">
+            <h2>Datos de la Gestoría</h2>
+            <p><strong>Dirección:</strong> Av. Ricardo Soriano, 2, Planta 2, Puerta H, Edificio Zelim II<br>29601 Marbella, Málaga</p>
+            <p><strong>Teléfono:</strong> <a href="tel:952827893">952 82 78 93</a></p>
+            <p><strong>Valoración media:</strong> ⭐⭐⭐⭐⭐ 5,0 (4 opiniones)</p>
+        </section>
+
+        <section class="formularios">
+            <div class="formulario-box">
+                <h3>Contacte con nosotros</h3>
+                <form id="contactForm">
+                    <input type="text" id="nombre" placeholder="Su Nombre o Empresa" required>
+                    <input type="email" id="email" placeholder="Su Correo Electrónico" required>
+                    <input type="tel" id="telefono" placeholder="Su Teléfono" required>
+                    <textarea id="mensaje" rows="5" placeholder="¿En qué trámite podemos ayudarle?" required></textarea>
+                    <button type="submit" class="btn">Enviar Consulta</button>
+                </form>
+            </div>
+
+            <div class="formulario-box reseña-box">
+                <h3>Valore nuestros servicios</h3>
+                <p>Deje su opinión y comparta su experiencia con nosotros.</p>
+                <form id="reviewForm">
+                    <input type="text" placeholder="Su Nombre" required>
+                    <select required>
+                        <option value="">Puntuación...</option>
+                        <option value="5">⭐⭐⭐⭐⭐ Excelente</option>
+                        <option value="4">⭐⭐⭐⭐ Muy bueno</option>
+                        <option value="3">⭐⭐⭐ Bueno</option>
+                    </select>
+                    <textarea rows="3" placeholder="Escriba su reseña aquí..." required></textarea>
+                    <label>Subir fotografía relacionada:</label>
+                    <input type="file" accept="image/*">
+                    <button type="submit" class="btn btn-alt">Publicar Opinión</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gestoría Administrativa Alkanafani. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

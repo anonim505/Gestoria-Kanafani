@@ -1,0 +1,378 @@
+/* VARIABLES DE COLOR BASADAS EN EL ESTILO CORPORATIVO (Oro, Bronce, Oscuro) */
+:root {
+    --bg-dark: #1a1511;
+    --bg-light: #f9f8f6;
+    --gold: #c6a87c;
+    --gold-hover: #b09165;
+    --text-main: #333333;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-light);
+    line-height: 1.7;
+}
+
+h1, h2, h3, .logo-symbol {
+    font-family: 'Cinzel', serif; /* Tipografía elegante para títulos */
+}
+
+/* TOP BAR */
+.top-bar {
+    background-color: var(--bg-dark);
+    color: var(--gold);
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 50px;
+    font-size: 0.85rem;
+}
+
+.top-bar a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.top-bar a:hover {
+    color: var(--white);
+}
+
+/* HEADER Y NAVEGACIÓN EXTENDIDA */
+header {
+    background-color: var(--white);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-symbol {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--gold);
+    line-height: 1;
+}
+
+.logo-text h1 {
+    font-size: 1.8rem;
+    color: var(--bg-dark);
+    letter-spacing: 2px;
+}
+
+.logo-text p {
+    font-size: 0.8rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav ul.nav-links li a {
+    text-decoration: none;
+    color: var(--bg-dark);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+nav ul.nav-links li a:hover {
+    color: var(--gold);
+}
+
+/* Dropdown Menu */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--white);
+    min-width: 220px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    top: 100%;
+    left: 0;
+    border-top: 3px solid var(--gold);
+    list-style: none;
+}
+
+.dropdown-content li a {
+    display: block;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.btn-menu {
+    background-color: var(--bg-dark);
+    color: var(--white) !important;
+    padding: 10px 20px;
+    border-radius: 3px;
+}
+.btn-menu:hover {
+    background-color: var(--gold) !important;
+}
+
+/* HERO SECTION (Imponente) */
+.hero-section {
+    background: linear-gradient(rgba(26, 21, 17, 0.85), rgba(26, 21, 17, 0.85)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80') center/cover;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero-content h2 {
+    font-size: 3.5rem;
+    color: var(--gold);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 15px 35px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--gold);
+    color: var(--bg-dark);
+}
+
+.btn-primary:hover {
+    background-color: var(--white);
+}
+
+.btn-secondary {
+    border: 2px solid var(--gold);
+    color: var(--gold);
+}
+
+.btn-secondary:hover {
+    background-color: var(--gold);
+    color: var(--bg-dark);
+}
+
+/* SECCIÓN DE SERVICIOS (Extensa) */
+.services-section {
+    padding: 80px 50px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    color: var(--bg-dark);
+}
+
+.separator {
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+    margin: 15px auto;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 35px 25px;
+    border: 1px solid #eaeaea;
+    border-top: 4px solid var(--gold);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+    color: var(--bg-dark);
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.service-card ul {
+    list-style: none;
+}
+
+.service-card ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.service-card ul li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+/* SECCIÓN DE CONTACTO DIRECTO */
+.contact-section {
+    background-color: var(--bg-dark);
+    padding: 80px 20px;
+    text-align: center;
+    color: var(--white);
+}
+
+.contact-box {
+    max-width: 800px;
+    margin: auto;
+}
+
+.contact-box h2 {
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.contact-box p {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #ccc;
+}
+
+.direct-contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.massive-btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: var(--white);
+    color: var(--bg-dark);
+    padding: 20px 40px;
+    text-decoration: none;
+    border-radius: 5px;
+    min-width: 300px;
+    transition: all 0.3s;
+}
+
+.massive-btn:hover {
+    background: var(--gold);
+    color: var(--white);
+    transform: scale(1.05);
+}
+
+.massive-btn .icon {
+    font-size: 2.5rem;
+}
+
+.text-btn {
+    text-align: left;
+}
+
+.text-btn .title {
+    display: block;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+}
+
+.massive-btn:hover .text-btn .title {
+    color: var(--white);
+}
+
+.text-btn .number {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.address-info {
+    border-top: 1px solid #444;
+    padding-top: 30px;
+    font-size: 1.1rem;
+    color: #aaa;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    color: #888;
+    padding: 50px 50px 20px;
+    text-align: center;
+}
+
+.footer-brand h3 {
+    color: var(--gold);
+    font-size: 2rem;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 0.85rem;
+}
